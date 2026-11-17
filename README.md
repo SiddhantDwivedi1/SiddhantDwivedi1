@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=siddhantdwivedi1&label=Profile%20views&color=0e75b6&style=flat" alt="siddhantdwivedi1" /> </p>
 
-- 💬 Ask me about **JavaScript**
+- 💬 Ask me about **React js**
 
 - 📫 How to reach me **sid14.gkp@gmail.com**
 
