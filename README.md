@@ -84,16 +84,3 @@
 </div>
 
 ###
-
-<div data-importer="stats" align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SiddhantDwivedi1&show_icons=true&include_all_commits=true&count_private=true&theme=dracula&hide_border=false" height="150" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SiddhantDwivedi1&layout=compact&langs_count=5&card_width=320&theme=dracula&hide_border=false" height="150" alt="languages graph" />
-</div>
-
-###
-
-<div data-importer="border">
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt"  />
-</div>
-
-###
